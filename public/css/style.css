@@ -1,0 +1,83 @@
+
+  body {
+            font-family: 'Arial', sans-serif;
+            background-color: white;
+  }
+.sidebar{
+
+    background-color: white;
+}
+.nav-link{
+    color:#36454F;
+}
+.nav-link:hover {
+  background-color: #f0f0f0; /* You can change this to any desired highlight color */
+  color: black;
+}
+
+.nav-link.active {
+  background-color: #f0f0f0; /* You can change this to any desired highlight color */
+  color: black;
+}
+.content{
+    background-color:  gray;
+}
+
+
+.sidebar-nav {
+    background: #0061af;
+}
+.logoImg {
+    background: #ffffff;
+    margin: 10px -20px;
+    padding: 0px 5px;
+}
+.sidebar-nav nav.sidebar {
+    background: #0061af;
+}
+.nav-link.active {
+    background-color: #f0f0f0;
+    color: #0061af;
+    
+}
+a.nav-link {
+    color:#ffffff;
+    border-bottom: 1px solid #ffffff;
+}
+
+.content.mt-4.ContentSection {
+    border: 1px solid #cecece;
+    background: #ffffff;
+    padding: 10px;
+    border-radius: 10px;
+}
+.templateTable thead {
+    background:#0061af;
+    color:#ffffff;
+}
+.templateTable > thead > tr th:nth-child(1), .templateTable > tbody > tr td:nth-child(1){
+    width:70%;
+    vertical-align: middle;
+}
+.editBtn, .deleteBtn, .createBtn{
+    margin: 0 10% 0 0;
+    padding: 10px 40px;
+    font-size:15px;
+    font-weight:700;
+}
+.createBtn {
+    background:#0061af;
+    color:#ffffff;
+}
+.addEvenHead {
+    font-size: 30px;
+    font-weight: 700;
+    background: #0061af;
+    color: #ffffff;
+    width: 100%;
+    padding: 5px 10px;
+}
+.addEvenBox {
+    width:100%;
+    margin:10px 0;
+}

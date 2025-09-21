@@ -1,0 +1,1 @@
+cd /home/u285707107/domains/vcm.alkhidmat.org && php artisan dailytask:sendmail >> /dev/null 2>&1
